@@ -1,1 +1,0 @@
-"""ShiftCare application package."""
